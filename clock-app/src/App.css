@@ -1,0 +1,78 @@
+.clock {
+  width: min(100%, 1500px);
+  padding: clamp(32px, 7vh, 72px) 20px;
+  text-align: center;
+}
+
+.time-display {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0.16em;
+  margin: 0;
+  color: #25352c;
+  font-family: "Courier New", monospace;
+  font-size: clamp(160px, 20vw, 300px);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.06em;
+  white-space: nowrap;
+}
+
+.period {
+  color: #668373;
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  font-size: 0.24em;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.date {
+  margin: 12px 0 0;
+  color: #668373;
+  font-size: clamp(14px, 1.4vw, 17px);
+}
+
+.timer {
+  margin: 36px auto 0;
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+}
+
+#target-time {
+  display: block;
+  width: min(100%, 290px);
+  margin: 8px auto 14px;
+  padding: 8px 10px;
+  border: 1px solid #cbd9ce;
+  border-radius: 10px;
+  background: #fff;
+  color: #25352c;
+  font-size: 14px;
+}
+
+#target-time:focus-visible {
+  outline: 3px solid #8ab69a;
+  outline-offset: 3px;
+}
+
+@media (max-width: 520px) {
+  .clock {
+    padding-inline: 12px;
+  }
+
+  .timer {
+    margin-top: 28px;
+  }
+}
+.countdown {
+  margin: 20px auto 0;
+}
+
+.countdown-time {
+  margin: 0;
+  color: #365c43;
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  font-size: 42px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
